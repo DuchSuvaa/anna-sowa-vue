@@ -4,11 +4,11 @@
       <img src="/date.png" alt="Date" />
       {{ item.time?.[locale] }}
     </div>
+    <div v-if="item.description?.[locale]" class="news-item__description">{{ item.description?.[locale] }}</div>
     <div v-if="item.venue?.[locale]" class="news-item__place">
       <img src="/place.png" alt="Place" />
       {{ item.venue?.[locale] }}
     </div>
-    <div v-if="item.description?.[locale]" class="news-item__description">{{ item.description?.[locale] }}</div>
     <div v-if="item.performed?.[locale]" class="news-item__performed">{{ item.performed?.[locale] }}</div>
     <div v-if="item.link" class="news-item__link">
       <a :href="item.link" target="_blank" rel="noopener noreferrer" class="work-link">Link</a>
